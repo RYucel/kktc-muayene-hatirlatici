@@ -11,6 +11,7 @@ import {
   Info,
   ShieldCheck,
 } from "lucide-react";
+import { AddToCalendar } from "@/components/AddToCalendar";
 import { PhaseBadge } from "@/components/PhaseBadge";
 import { SubscribePanel } from "@/components/SubscribePanel";
 import { getTelegramBotUsername } from "@/lib/config";
@@ -171,6 +172,10 @@ export default async function PrefixResultPage({ params }: PageProps) {
                       resmî duyuruyu inceleyin.
                     </p>
                   </div>
+                ) : null}
+
+                {primary.phase !== "passed" ? (
+                  <AddToCalendar prefix={prefix} window={primary} />
                 ) : null}
 
                 <div className="mt-6 rounded-xl border border-line bg-paper/50 px-4 py-3.5">

@@ -8,6 +8,7 @@ Kuzey Kıbrıs'ta **özel binek araç, motosiklet, hibrit ve elektrikli araç** 
 
 - **Önekle sorgulama:** Plakanın tamamı değil yalnızca öneki sorulur (ör. `K`, `DM`, `NA`). URL'de ve veritabanında plakanın tamamı tutulmaz.
 - **Abonelik:** E-posta (çift onay bağlantısı) veya Telegram (`/start <bağlantı belirteci>`). Onay öncesi mesaj gönderilmez.
+- **Takvime ekleme:** Sonuç sayfasından muayene penceresi tek dokunuşla Google Takvim'e veya `.ics` dosyası olarak telefon takvimine (Apple, Samsung vb.) eklenebilir. Hesap veya e-posta doğrulaması gerekmez; etkinlik tüm gün sürer ve 14 gün önce, başlangıç günü ile bitmeden 3 gün önce hatırlatma alarmları içerir.
 - **Yönetim bağlantısı:** Abone, imzalı bağlantı üzerinden araçlarını görür, tek tek kaldırır veya tümünü durdurur. Her e-postada tek tıkla çıkış başlığı (`List-Unsubscribe`) vardır.
 - **Hatırlatmalar:**
   - Yeni duyuru yayımlandığında eşleşen öneklere **duyuru** mesajı (yalnızca duyurudan önce etkinleşmiş aboneliklere),
