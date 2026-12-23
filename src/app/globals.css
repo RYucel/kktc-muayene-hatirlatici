@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4eee3;
+  --color-paper-deep: #ebe1d0;
+  --color-cream: #fffdf8;
+  --color-ink: #14231f;
+  --color-ink-soft: #3e4c47;
+  --color-muted: #6b7772;
+  --color-line: #e3d9c8;
+  --color-line-strong: #d3c5ad;
+  --color-accent: #c85a2a;
+  --color-accent-dark: #a8471f;
+  --color-accent-soft: #f9e7db;
+  --color-teal: #1f5f57;
+  --color-teal-dark: #174842;
+  --color-teal-soft: #e2efec;
+  --color-gold: #9a7431;
+  --color-gold-soft: #f7edd6;
+  --color-danger: #a63325;
+  --color-danger-soft: #f9e2de;
+  --color-success: #1d6a48;
+  --color-success-soft: #dcf0e4;
+
+  --font-display: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-paper);
+    background-image:
+      radial-gradient(
+        circle at 12% 4%,
+        rgba(200, 90, 42, 0.09),
+        transparent 34%
+      ),
+      radial-gradient(
+        circle at 90% 0%,
+        rgba(31, 95, 87, 0.11),
+        transparent 32%
+      ),
+      linear-gradient(180deg, #f8f3ea 0%, #f4eee3 42%, #f0e8d9 100%);
+    background-attachment: fixed;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgba(200, 90, 42, 0.22);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+@utility paper-card {
+  border: 1px solid var(--color-line);
+  background: var(--color-cream);
+  border-radius: 1.5rem;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 24px 50px -34px rgba(20, 35, 31, 0.35);
+}
+
+@utility dotted-rule {
+  background-image: radial-gradient(
+    circle,
+    var(--color-line-strong) 1px,
+    transparent 1.2px
+  );
+  background-size: 10px 10px;
+  background-repeat: repeat-x;
+  background-position: center;
+  height: 10px;
+}
